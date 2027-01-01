@@ -1,0 +1,12 @@
+{
+  "name": "geralt_verify_sample",
+  "display_name": "Geralt Verify Sample",
+  "description": "Sample integration metadata used for workflow verification.",
+  "version": "1.0.0",
+  "actions": [
+    {
+      "name": "ping",
+      "description": "Returns pong."
+    }
+  ]
+}
